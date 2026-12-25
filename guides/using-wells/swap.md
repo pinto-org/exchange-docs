@@ -2,6 +2,8 @@
 
 Tokens in Wells can be bought and sold on the [Swap](https://pinto.exchange/#/swap) page.
 
+Swaps in fee-enabled Pinto Wells carry a default [Well fee](../../resources/fee-info.md) of 0.25%.
+
 1. Make sure you are on [pinto.exchange](https://pinto.exchange) and [connect your wallet](../basics/connect-to-pinto-exchange.md).
 2. Navigate to the “Swap” page.
 3. In the first field select the input token, or the asset you would like to sell. The dropdown menu will show each available input token and the total balance in your wallet.

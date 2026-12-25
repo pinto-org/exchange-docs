@@ -1,5 +1,7 @@
 # Add Liquidity
 
+On fee-enabled Pinto Wells, initial and proportional additions are free. The default [Well fee](../../resources/fee-info.md) is 0.25% on the imbalanced portion of other additions.
+
 1. Make sure you are on [pinto.exchange](https://pinto.exchange) and [connect your wallet](../basics/connect-to-pinto-exchange.md).
 2. Navigate to the “Liquidity” page. The "View Wells" tab shows available Wells.
 3. Select the Well and select "Add/Rm Liquidity".
