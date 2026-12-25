@@ -10,4 +10,8 @@ Oracles are a core piece of the decentralized financial tech stack. Non-network-
 
 **Multi Flow** is a multi-block MEV resistant network-native oracle for arbitrary current data in an EVM for both instantaneous and time-weighted values.
 
+### Pumps used by Pinto
+
+The PINTO:USDC, PINTO:cbETH and PINTO:cbBTC Wells apply reserve caps at one-second intervals. [PI-18](https://pinto.money/pi/18/) replaced the Pump for PINTO:USDC. If the new Pump cannot calculate a valid capped update, it keeps the last valid capped reserves. See [Contracts](../resources/contracts.md) for the Pump used by each Well.
+
 Check out the [Multi Flow whitepaper](https://pinto.exchange/multi-flow-pump.pdf) for more information and complete formulas.

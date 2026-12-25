@@ -1,5 +1,7 @@
 # Remove Liquidity
 
+Proportional withdrawals are free. Single-token and imbalanced removals in fee-enabled Pinto Wells carry a default [Well fee](../../resources/fee-info.md) of 0.25%.
+
 1. Make sure you are on [pinto.exchange](https://pinto.exchange) and [connect your wallet](../basics/connect-to-pinto-exchange.md).
 2. Navigate to the “Liquidity” page. Under the "My Liquidity Positions" tab, select the Well from which you want to remove liquidity.
 3. Select "Add/Rm Liquidity" then "Remove Liquidity".
