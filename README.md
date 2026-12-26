@@ -14,6 +14,6 @@ There are numerous risks associated with Pinto Exchange. Before interacting with
 #### Links <a href="#links" id="links"></a>
 
 * [Introduction](intro/why-pinto-exchange.md)
-* [Components](broken-reference)
-* [Implementations](broken-reference)
+* [Components](components/well.md)
+* [Implementations](implementations/overview.md)
 * [Other Links](resources/links.md)
